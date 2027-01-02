@@ -1,0 +1,16 @@
+{
+  "name": "Hotel Registration Card",
+  "short_name": "Registration",
+  "description": "Hotel guest registration card, arrival list and key card QR for reception.",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#17140f",
+  "theme_color": "#FFBD71",
+  "icons": [
+    {"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
